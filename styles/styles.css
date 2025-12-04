@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    background-color: #F5A855;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #000;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+/* ========== HERO SECTION (background.png) ========== */
+.hero {
+    width: 100%;
+    height: 900px;
+    background-image: url('../images/background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 120px;
+    font-weight: 900;
+    color: white;
+    line-height: 0.9;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 40px;
+    line-height: 1.4;
+}
+
+.btn-buy {
+    background-color: #A8E6F5;
+    color: #000;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-buy:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== ABOUT SECTION ========== */
+.about {
+    background-color: white;
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.about p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ========== PRODUCTS SECTION ========== */
+.products {
+    background-color: #B8E6E1;
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.products h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 60px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    text-align: center;
+}
+
+.product-card img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.product-card img:hover {
+    transform: scale(1.05);
+}
+
+.product-card h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 20px;
+    min-height: 40px;
+}
+
+.btn-product {
+    background-color: #FFA855;
+    color: #000;
+    padding: 12px 35px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-product:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== GAME RULES SECTION (bg-grid.png) ========== */
+.game-rules {
+    background-image: url('../images/bg-grid.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 50px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    min-height: 600px;
+}
+
+.rules-content {
+    flex: 1;
+}
+
+.rules-content h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.rules-content p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+}
+
+.rules-image {
+    flex: 1;
+}
+
+.rules-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    background-color: #2C2C2C;
+    padding: 40px 50px;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-item h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+/* ========== RESPONSIVE ========== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .hero {
+        height: 600px;
+        padding: 0 30px;
+    }
+
+    .hero h1 {
+        font-size: 80px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .game-rules {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .rules-image img {
+        max-width: 400px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        height: 500px;
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .btn-buy {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+
+    .about,
+    .products,
+    .game-rules {
+        padding: 60px 20px;
+    }
+
+    .about h2,
+    .products h2,
+    .rules-content h2 {
+        font-size: 28px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .product-card img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .footer {
+        padding: 30px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Móviles pequeños */
+@media (max-width: 480px) {
+    .hero {
+        height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .about h2,
+    .products h2,
+    .rules-content h2 {
+        font-size: 24px;
+    }
+
+    .product-card img {
+        width: 180px;
+        height: 180px;
+    }
+}
