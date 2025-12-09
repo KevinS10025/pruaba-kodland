@@ -1,99 +1,108 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>НЕ_ПУПЫРКА.РУ - Pop It!</title>
-    <link rel="stylesheet" href="../styles/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NO_BURBUJA.RU - Pop It!</title>
+  <link rel="stylesheet" href="../styles/styles.css">
 </head>
-
 <body>
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="logo">НЕ_ПУПЫРКА.РУ</div>
-        <ul class="nav-links">
-            <li><a href="#about">О НАС</a></li>
-            <li><a href="#discounts">СКИДКИ</a></li>
-            <li><a href="#contact">КОНТАКТЫ</a></li>
-        </ul>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__logo">NO_BURBUJA.RU</div>
+
+    <div class="header__burger" id="burger">☰</div>
+
+    <nav class="header__nav" id="menu">
+      <a href="#about" class="header__link">Sobre nosotros</a>
+      <a href="#products" class="header__link">Productos</a>
+      <a href="#rules" class="header__link">Cómo jugar</a>
+      <a href="#contact" class="header__link">Contactos</a>
     </nav>
+  </header>
 
-    <!-- Hero Section - Background.png como fondo -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>POP IT!</h1>
-            <p class="hero-subtitle">Лучшая игрушка-антистресс - бесконечная пупырчатая пленка!</p>
-            <button class="btn-buy">КУПИТЬ</button>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__content">
+      <h1 class="hero__title">POP IT!</h1>
+      <p class="hero__subtitle">
+        Relaja tu mente reventando burbujas infinitas.  
+        Suave. Satisfactorio. Adictivo.
+      </p>
+      <button class="hero__btn">Comprar ahora</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2 class="about__title">¿Qué es un Pop It?</h2>
+    <p class="about__text">
+      Un juguete sensorial diseñado para reducir estrés y ansiedad.
+      Su textura flexible y burbujas permiten presionar infinitamente.
+    </p>
+    <p class="about__text">
+      Ideal para relajación, concentración y diversión en cualquier edad.
+    </p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <h2 class="products__title">Nuestros productos</h2>
+    <p class="products__desc">Modelos coloridos, suaves y de alta calidad.</p>
+
+    <div class="products__carousel">
+      <button class="products__arrow" id="prevBtn">‹</button>
+
+      <div class="products__track" id="carouselTrack">
+        
+        <!-- CARD 1 -->
+        <div class="products__card">
+          <img src="../images/square.png" class="products__img">
+          <h3 class="products__name">Cuadrado multicolor</h3>
+          <p class="products__text">Sensación suave y relajante al tacto.</p>
+          <button class="products__btn">Comprar</button>
         </div>
-    </section>
 
-    <!-- What is Pop It Section -->
-    <section class="about" id="about">
-        <h2>Что такое Pop it?</h2>
-        <p>Pop it дословно переводится как «лопни это». Это детская игра, процесс в которой можно сравнить с лопаньем
-            воздушно-пузырчатой упаковочной пленки. Но в отличии от пленки поп-иты можно давить с характерными
-            ощущениями и звуками «бесконечно»: десятки силиконовых пузырей просто выдавливаются в другую сторону.</p>
-    </section>
-
-    <!-- Products Section -->
-    <section class="products" id="discounts">
-        <h2>Выбери свой Pop-It!</h2>
-        <div class="products-grid">
-            <div class="product-card">
-                <img src="../images/square.png" alt="Разноцветный квадратный">
-                <h3>Разноцветный квадратный</h3>
-                <button class="btn-product">КУПИТЬ</button>
-            </div>
-            <div class="product-card">
-                <img src="../images/amongus.png" alt="Among Us, мраморный">
-                <h3>Among Us, мраморный</h3>
-                <button class="btn-product">КУПИТЬ</button>
-            </div>
-            <div class="product-card">
-                <img src="../images/round.png" alt="Разноцветный круглый">
-                <h3>Разноцветный круглый</h3>
-                <button class="btn-product">КУПИТЬ</button>
-            </div>
+        <!-- CARD 2 -->
+        <div class="products__card">
+          <img src="../images/amongus.png" class="products__img">
+          <h3 class="products__name">Among Us</h3>
+          <p class="products__text">Divertido y perfecto para gamers.</p>
+          <button class="products__btn">Comprar</button>
         </div>
-    </section>
 
-    <!-- Game Rules Section - bg-grid.png como fondo -->
-    <section class="game-rules">
-        <div class="rules-content">
-            <h2>Правила игры</h2>
-            <p>Игроки ходят по очереди и нажимают на пупырки. Нужно обязательно заканчивать ряд который начали. Нажимать
-                можно максимум на 3 пупырки подряд (в одном ряду, не важно первые 3, последние, или, к примеру, вторая,
-                третья и четвертая - главное чтобы не было разрывов между выбранным рядом, и количество пупырок, если
-                они не находятся впритык!) Задача сделать так, чтобы соперник сходил последним. Кто ходит последним -
-                тот проиграл!</p>
+        <!-- CARD 3 -->
+        <div class="products__card">
+          <img src="../images/round.png" class="products__img">
+          <h3 class="products__name">Redondo Rainbow</h3>
+          <p class="products__text">Suave, flexible y muy adictivo.</p>
+          <button class="products__btn">Comprar</button>
         </div>
-        <div class="rules-image">
-            <img src="../images/photo.jpg" alt="Правила игры Pop It">
-        </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="footer" id="contact">
-        <div class="footer-content">
-            <div class="footer-item">
-                <h4>НЕ_ПУПЫРКА.РУ</h4>
-            </div>
-            <div class="footer-item">
-                <h4>Способы оплаты</h4>
-            </div>
-            <div class="footer-item">
-                <h4>Доставка</h4>
-            </div>
-            <div class="footer-item">
-                <h4>Опт</h4>
-            </div>
-            <div class="footer-item">
-                <h4>Контакты</h4>
-            </div>
-        </div>
-    </footer>
+      </div>
 
+      <button class="products__arrow" id="nextBtn">›</button>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="rules" id="rules">
+    <div class="rules__content">
+      <h2 class="rules__title">¿Cómo se juega?</h2>
+      <p class="rules__text">Presiona burbujas por turnos. No presiones la última.</p>
+      <p class="rules__text">Puedes presionar 1 a 3 burbujas por movimiento.</p>
+    </div>
+
+    <div class="rules__image">
+      <img src="../images/photo.jpg" class="rules__img">
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <p class="footer__text">© 2025 NO_BURBUJA.RU — El Pop It más adictivo.</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
 </body>
-
 </html>

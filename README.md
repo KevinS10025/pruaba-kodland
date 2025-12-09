@@ -1,1 +1,3 @@
-# pagina_kodland_prueba
+kodland prueba
+
+Proyecto web desarrollado con HTML, CSS (metodología BEM) y JavaScript, diseñado con enfoque visual atractivo, moderno y completamente responsive, utilizando Flexbox y Grid para una distribución correcta y ordenada de los elementos. Incluye menú hamburguesa funcional, carrusel dinámico y animaciones suaves para mejorar la experiencia del usuario. Se aplicó un uso adecuado de márgenes, paddings, tipografía y paleta de colores, garantizando buena legibilidad, estética y navegación. El proyecto cumple con todos los requisitos solicitados: código limpio, estructura clara, diseño adaptable y funciones interactivas para una presentación profesional y completa.
